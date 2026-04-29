@@ -74,13 +74,3 @@ How to Compile and Run
   java vmsimulation/Simulator V2 8 32 4 4 1 0
   java vmsimulation/Simulator V3 8 32 4 4 3 0
   java vmsimulation/Simulator V4 8 32 4 4 3 0
-
-How to Verify Output Against Professor Samples
------------------------------------------------
-  Place the q*_outputsample_*.txt files in the final-project folder, then:
-
-  java vmsimulation/Simulator V0 16 20 0 > my_output.txt
-  diff my_output.txt q0_outputsample_1.txt
-
-  If diff prints nothing, the output is correct.
-  Repeat for all 6 samples per version (V0 through V4).
